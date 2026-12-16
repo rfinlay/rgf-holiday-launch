@@ -30,6 +30,8 @@
   p{margin:0 0 1em}
   a{color:var(--green)}
   a:focus-visible,button:focus-visible{outline:3px solid var(--red);outline-offset:3px;border-radius:3px}
+  /* On green backgrounds the red ring would be ~1.4:1; use white there (Neo review 2026-12-16). */
+  nav a:focus-visible,.hero a:focus-visible,footer a:focus-visible{outline-color:#fff}
   img{max-width:100%;display:block}
   .wrap{max-width:var(--wrap);margin:0 auto;padding:0 var(--gutter)}
   .eyebrow{font-size:12px;letter-spacing:.16em;text-transform:uppercase;font-weight:600;color:var(--slate);margin:0 0 14px}
