@@ -66,7 +66,8 @@
   .hero .lede{font-size:clamp(17px,2.2vw,21px);color:var(--mist);max-width:540px;margin:22px 0 30px}
   .price{display:inline-flex;align-items:center;gap:14px;background:#fff;color:var(--ink);border-radius:8px;padding:12px 18px;border-left:6px solid var(--red)}
   .price .now{font-family:var(--head);font-weight:800;font-size:clamp(38px,8vw,52px);color:var(--green);line-height:1;letter-spacing:-.03em}
-  .price .was{color:var(--slate);text-decoration:line-through;font-size:17px;font-weight:500}
+  .price .was{color:var(--slate);font-size:17px;font-weight:600}
+  .price .was s{text-decoration:line-through;font-weight:500}
   .price .tag{display:block;font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600;color:var(--slate);margin-top:3px}
   .chips{display:flex;flex-wrap:wrap;gap:10px;margin-top:22px}
   .chip{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(255,255,255,.22);border-radius:999px;padding:7px 14px 7px 10px;font-size:14px;font-weight:600;color:#fff;text-decoration:none}
@@ -159,9 +160,9 @@
     <h1>Holiday <span>Launch</span></h1>
     <p class="lede">A real website for your business, live before Christmas. One page. Your services, your hours, your service area, and a button that calls or texts you.</p>
     <!-- SEASONAL HEADLINE END -->
-    <div class="price" aria-label="Price: $400, regular $500">
+    <div class="price" aria-label="Price: $400. Regularly $500.">
       <span class="now">$400</span>
-      <span><span class="was">$500</span><span class="tag">flat, holiday price through Jan 2</span></span>
+      <span><span class="was">Regularly <s>$500</s></span><span class="tag">flat, holiday price through Jan 2</span></span>
     </div>
     <div class="chips"><span class="chip"><i></i>Live in 5 to 7 days</span></div>
     <div class="cta-row">
